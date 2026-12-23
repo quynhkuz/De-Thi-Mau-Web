@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\QuynhKuz\\Desktop\\TH WEB\\TK WEB\\TK WEB.csproj": {}
+    "/Users/quynhkuz/Desktop/WEB/De-Thi-Mau-Web/TK WEB/TK WEB.csproj": {}
   },
   "projects": {
-    "C:\\Users\\QuynhKuz\\Desktop\\TH WEB\\TK WEB\\TK WEB.csproj": {
+    "/Users/quynhkuz/Desktop/WEB/De-Thi-Mau-Web/TK WEB/TK WEB.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\QuynhKuz\\Desktop\\TH WEB\\TK WEB\\TK WEB.csproj",
+        "projectUniqueName": "/Users/quynhkuz/Desktop/WEB/De-Thi-Mau-Web/TK WEB/TK WEB.csproj",
         "projectName": "TK WEB",
-        "projectPath": "C:\\Users\\QuynhKuz\\Desktop\\TH WEB\\TK WEB\\TK WEB.csproj",
-        "packagesPath": "C:\\Users\\QuynhKuz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\QuynhKuz\\Desktop\\TH WEB\\TK WEB\\obj\\",
+        "projectPath": "/Users/quynhkuz/Desktop/WEB/De-Thi-Mau-Web/TK WEB/TK WEB.csproj",
+        "packagesPath": "/Users/quynhkuz/.nuget/packages/",
+        "outputPath": "/Users/quynhkuz/Desktop/WEB/De-Thi-Mau-Web/TK WEB/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\QuynhKuz\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/quynhkuz/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -74,7 +74,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

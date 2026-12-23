@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TK WEB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68b97671d3abf92c1d0d1cd3ae2477cac168fa13")]
 [assembly: System.Reflection.AssemblyProductAttribute("TK WEB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TK WEB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,6 +7,13 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 
+
+// Thêm 2 biến môi trường: ACCEPT_EULA = Y và MSSQL_SA_PASSWORD = mật khẩu 
+// 1.10.0.16: Microsoft.EntityFrameworkCore.SqlServer và Microsoft.EntityFrameworkCore.Design
+
+// dotnet ef dbcontext scaffold "Name=ConnectionStrings:QLHangHoa" Microsoft.EntityFrameworkCore.SqlServer -o Models -c QLHangHoaContext
+
+
 builder.Services.AddDbContext<QLHangHoaContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("QLHangHoa")));
 
